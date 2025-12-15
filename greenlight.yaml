@@ -1,0 +1,43 @@
+calendarName: Greenlight 2026 Spring
+timezone: Asia/Seoul
+
+events:
+  - summary: Provide thesis committee members to representative
+    start: 2025-12-01T09:00
+    end: 2025-12-15T17:00
+    description: After deciding with your advisor, provide the names of three thesis committee members to the representative.
+
+  - summary: Submit committee list to graduate program coordinator
+    start: 2025-12-15T09:00
+    end: 2025-12-20T17:00
+    description: The representative should collect the list of thesis committee members and submit it to the graduate program coordinator.
+
+  - summary: Twp committee meetings - Introduction and discussion
+    start: 2026-02-23T09:00
+    end: 2026-03-23T18:00
+    description: Hold at least two meetings with the committee members (1st meeting - Introduction and discussion of the content)
+
+  - summary: Submit first Progress Check Report
+    start: 2026-04-02T09:00
+    end: 2026-04-02T18:00
+    description: Submit the first Progress Check Report, including the feedback from the committee members, to the department office.
+
+  - summary: Send Progress Check Report to coordinator
+    start: 2026-04-10T09:00
+    end: 2026-04-10T18:00
+    description: Send the Progress Check Report to the graduate program coordinator.
+
+  - summary: Submit Second Progress Check Report and thesis draft
+    start: 2026-05-08T09:00
+    end: 2026-05-08T18:00
+    description: Submit the Second Progress Check Report and thesis draft(PDF), including the feedback from the committee members, to the department office.
+
+  - summary: Greenlight thesis review within committees
+    start: 2026-05-15T09:00
+    end: 2026-05-20T18:00
+    description: Greenlight thesis review within the individual committees
+
+  - summary: Notification of Greenlight Review Results
+    start: 2026-05-31T09:00
+    end: 2026-05-31T18:00
+    description: Notification of Greenlight Review Results
